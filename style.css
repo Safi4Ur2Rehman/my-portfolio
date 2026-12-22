@@ -6,7 +6,7 @@
 }
 
 body {
-  background: #030817;
+  background: #0d1429;
   color: white;
   font-family: Arial, sans-serif;
 }
@@ -30,7 +30,7 @@ nav a {
 }
 
 nav a:hover {
-  color: #00bfff;
+  color: #ff7300;
 }
 
 .hero {
@@ -73,24 +73,19 @@ nav a:hover {
   display: inline-block;
   margin: 12px 8px 0 0;
   padding: 14px 22px;
-  border-radius: 30px;
+  border-radius: 10px;
   text-decoration: none;
   color: white;
   background: linear-gradient(90deg, #008cff, #a020f0);
 }
-.btn-cv {
-    display: inline-block;
-    margin-left: 15px;
-    padding: 12px 22px;
-    color: white;
-    text-decoration: none;
-    border: 2px solid #8b2cff;
-    border-radius: 30px;
-    transition: 0.3s ease;
-    background: linear-gradient(90deg, #008cff, #a000ff);
-    border-color: transparent;
-    transform: translateY(-3px);
-  }
+.btn:hover{
+  box-shadow: none;
+  transform: translate(0px, 2.2px);
+
+}
+.btn:active{
+  transform: scale(0.96) translate(0px, 3.2px);
+}
   
 .project-image {
     width: 100%;
@@ -158,24 +153,30 @@ nav a:hover {
 /* ABOUT PAGE */
 
 .about-section {
+  
   min-height: 80vh;
   display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 70px;
+  flex-direction: row-reverse;
+  
+  
+  /* align-items: center;
+  justify-content: center; */
+  gap: 157px;
   padding: 70px 8%;
 }
 
 .about-image img {
   width: 320px;
   max-width: 100%;
-  border-radius: 25px;
+  border-radius: 20px;
   border: 1px solid #5c35ff;
   box-shadow: 0 0 35px #24105c;
+  
 }
 
 .about-content {
   max-width: 650px;
+  
 }
 
 .tagline {
@@ -409,6 +410,11 @@ nav a:hover {
   border: 1px solid #324d91;
   border-radius: 20px;
   color: #73d9ff;
+  
+}
+.tech-tags a {
+  text-decoration: none;
+  color: inherit;
 }
 
 .project-links {
